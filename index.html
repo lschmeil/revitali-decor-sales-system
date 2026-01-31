@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Conclusão de Venda - Revitali Decor</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            beige: {
+              50: '#faf8f5',
+              100: '#f5f0e8',
+              200: '#e8dfd0',
+              300: '#d9ccb5',
+              400: '#c7b595',
+              500: '#b59e7a',
+              600: '#9e8563',
+              700: '#7f6a4f',
+              800: '#665540',
+              900: '#534433',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap');
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5f0e8;
+    }
+    
+    .logo-text {
+      font-family: 'Playfair Display', serif;
+    }
+    
+    .form-input:focus {
+      box-shadow: 0 0 0 3px rgba(181, 158, 122, 0.3);
+      border-color: #b59e7a;
+    }
+    
+    .submit-btn {
+      transition: all 0.3s ease;
+      background-color: #b59e7a;
+    }
+    
+    .submit-btn:hover {
+      background-color: #9e8563;
+      transform: translateY(-2px);
+    }
+    
+    .submit-btn:active {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-beige-100">
+  <div class="container mx-auto px-4 py-8 max-w-3xl">
+    <!-- Header with Logo -->
+    <div class="flex flex-col items-center mb-8">
+      <div class="w-24 h-24 rounded-full bg-beige-300 flex items-center justify-center mb-4 shadow-md">
+        <i class="fas fa-home text-4xl text-beige-700"></i>
+      </div>
+      <h1 class="logo-text text-3xl font-semibold text-beige-800">Revitali Decor</h1>
+      <p class="text-beige-600 mt-2">Transformando ambientes com elegância</p>
+    </div>
+    
+    <!-- Sales Form Card -->
+    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+      <div class="bg-beige-500 px-6 py-4">
+        <h2 class="text-xl font-semibold text-white">Conclusão de Venda</h2>
+      </div>
+      
+      <form id="salesForm" class="p-6 space-y-5" autocomplete="off">
+        <!-- Date Field -->
+        <div>
+          <label for="saleDate" class="block text-sm font-medium text-beige-700 mb-1">
+            <i class="fas fa-calendar-alt mr-2"></i>Data da Venda
+          </label>
+          <input type="date" id="saleDate" name="saleDate" required 
+                 class="form-input w-full px-4 py-2 border border-beige-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-beige-300" />
+        </div>
+        
+        <!-- Customer Name -->
+        <div>
+          <label for="customerName" class="block text-sm font-medium text-beige-700 mb-1">
+            <i class="fas fa-user mr-2"></i>Nome do Cliente
+          </label>
+          <input type="text" id="customerName" name="customerName" required 
+                 class="form-input w-full px-4 py-2 border border-beige-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-beige-300" />
+        </div>
+        
+        <!-- Address -->
+        <div>
+          <label for="address" class="block text-sm font-medium text-beige-700 mb-1">
+            <i class="fas fa-map-marker-alt mr-2"></i>Endereço
+          </label>
+          <input type="text" id="address" name="address" required 
+                 class="form-input w-full px-4 py-2 border border-beige-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-beige-300" />
+        </div>
+        
+        <!-- Environment -->
+        <div>
+          <label for="environment" class="block text-sm font-medium text-beige-700 mb-1">
+            <i class="fas fa-door-open mr-2"></i>Ambiente
+          </label>
+          <input type="text" id="environment" name="environment" required 
+                 class="form-input w-full px-4 py-2 border border-beige-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-beige-300" />
+        </div>
+        
+        <!-- Wallpaper -->
+        <div>
+          <label for="wallpaper" class="block text-sm font-medium text-beige-700 mb-1">
+            <i class="fas fa-paint-roller mr-2"></i>Papel de Parede
+          </label>
+          <input type="text" id="wallpaper" name="wallpaper" required 
+                 class="form-input w-full px-4 py-2 border border-beige-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-beige-300" />
+        </div>
+        
+        <!-- Roll Quantity -->
+        <div>
+          <label for="rollQuantity" class="block text-sm font-medium text-beige-700 mb-1">
+            <i class="fas fa-ruler-combined mr-2"></i>Quantidade de Rolos
+          </label>
+          <input type="number" id="rollQuantity" name="rollQuantity" min="1" required 
+                 class="form-input w-full px-4 py-2 border border-beige-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-beige-300" />
+        </div>
+        
+        <!-- Total Sale -->
+        <div>
+          <label for="totalSale" class="block text-sm font-medium text-beige-700 mb-1">
+            <i class="fas fa-money-bill-wave mr-2"></i>Total da Venda (R$)
+          </label>
+          <div class="relative">
+            <span class="absolute left-3 top-2 text-beige-600">R$</span>
+            <input type="number" id="totalSale" name="totalSale" step="0.01" min="0" required 
+                   class="form-input w-full px-10 py-2 border border-beige-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-beige-300" />
+          </div>
+        </div>
+        
+        <!-- Submit Button -->
+        <button type="submit" class="submit-btn w-full py-3 px-4 text-white font-medium rounded-lg shadow-md hover:shadow-lg">
+          <i class="fas fa-check-circle mr-2"></i>Enviar Venda
+        </button>
+        
+        <!-- Message Display -->
+        <div id="formMessage" class="hidden py-3 px-4 rounded-lg text-center font-medium"></div>
+      </form>
+    </div>
+    
+    <!-- Footer -->
+    <div class="mt-8 text-center text-beige-600 text-sm">
+      <p>© 2023 Revitali Decor. Todos os direitos reservados.</p>
+      <div class="flex justify-center space-x-4 mt-3">
+        <a href="#" class="text-beige-500 hover:text-beige-700"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-beige-500 hover:text-beige-700"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="text-beige-500 hover:text-beige-700"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById("salesForm");
+    const messageEl = document.getElementById("formMessage");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      messageEl.textContent = "";
+      messageEl.className = "hidden";
+
+      const formData = new FormData(form);
+      const data = {};
+      formData.forEach((value, key) => {
+        data[key] = value;
+      });
+
+      // Seu URL do Apps Script
+      const scriptURL = "https://script.google.com/macros/s/AKfycbxJ2yJDVzMSyY9nIcU_GR3eseYponW3DRQu33KWPNWFoole5W-TS35dcRAzK2bEri2faQ/exec";
+
+      try {
+        // Mostra loading no botão
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const originalBtnText = submitBtn.innerHTML;
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Enviando...';
+        submitBtn.disabled = true;
+
+        await fetch(scriptURL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: {
+            "Content-Type": "application/x-www-form-urlencoded",
+          },
+          body: new URLSearchParams(data).toString(),
+        });
+
+        // Sucesso
+        messageEl.textContent = "Venda enviada com sucesso!";
+        messageEl.className = "block bg-green-100 text-green-700";
+        form.reset();
+      } catch (error) {
+        console.error(error);
+        messageEl.textContent = "Erro ao enviar, tente novamente.";
+        messageEl.className = "block bg-red-100 text-red-700";
+      } finally {
+        // Reseta botão
+        const submitBtn = form.querySelector('button[type="submit"]');
+        submitBtn.innerHTML = '<i class="fas fa-check-circle mr-2"></i>Enviar Venda';
+        submitBtn.disabled = false;
+
+        // Scroll até a mensagem
+        messageEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    });
+  </script>
+</body>
+</html>
