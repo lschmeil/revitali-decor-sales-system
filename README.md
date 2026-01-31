@@ -53,4 +53,4 @@ Aplicar na prática conceitos de:
  ┣ 📄 index.html
  ┗ 📄 README.md
 
- <img width="1906" height="364" alt="image" src="https://github.com/user-attachments/assets/ca3438ab-68d2-4ab2-a154-6e8c735af62b" />
+
