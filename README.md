@@ -1,15 +1,26 @@
 # 🏠 Conclusão de Venda – Revitali Decor
 
-Sistema web desenvolvido para registrar **conclusões de vendas** da empresa **Revitali Decor**, enviando os dados automaticamente para uma **planilha do Google Sheets** por meio do **Google Apps Script**.
+Projeto web desenvolvido para realizar o **registro de conclusões de vendas** da empresa **Revitali Decor**, com envio automático dos dados para uma **planilha do Google Sheets** por meio de **integração com Google Apps Script**.
 
-O projeto foi desenvolvido em **HTML puro**, com **CSS e JavaScript incorporados no mesmo arquivo**, conforme proposta didática.
+O sistema foi construído utilizando **HTML puro**, contendo **CSS e JavaScript incorporados no mesmo arquivo**, conforme proposta didática.
+
+---
+
+## 🎯 Objetivo do Projeto
+
+Aplicar na prática conceitos de:
+- Desenvolvimento Web
+- Criação de formulários interativos
+- Integração de aplicações front-end com serviços externos
+- Automação de registros em planilhas
+- Documentação e versionamento de projetos no GitHub
 
 ---
 
 ## 📋 Funcionalidades
 
-- Formulário moderno e responsivo
-- Registro de dados da venda:
+- Formulário responsivo para conclusão de vendas
+- Registro das seguintes informações:
   - Data da venda
   - Nome do cliente
   - Endereço
@@ -18,8 +29,8 @@ O projeto foi desenvolvido em **HTML puro**, com **CSS e JavaScript incorporados
   - Quantidade de rolos
   - Valor total da venda
 - Envio automático dos dados para o Google Sheets
-- Feedback visual de sucesso ou erro no envio
-- Interface estilizada com Tailwind CSS e Font Awesome
+- Mensagens visuais de sucesso ou erro
+- Interface moderna e amigável
 
 ---
 
@@ -38,6 +49,8 @@ O projeto foi desenvolvido em **HTML puro**, com **CSS e JavaScript incorporados
 ## 📁 Estrutura do Projeto
 
 ```text
-📦 projeto-revitali-decor
+📦 conclusao-venda-revitali-decor
  ┣ 📄 index.html
  ┗ 📄 README.md
+
+ <img width="1906" height="364" alt="image" src="https://github.com/user-attachments/assets/ca3438ab-68d2-4ab2-a154-6e8c735af62b" />
